@@ -78,3 +78,8 @@ docs/protocol_ru.md    analysis protocol fixed before model training (Russian)
 - One test rig and one public dataset, with no independent measurement campaigns or timestamps.
 - Grouping and purging reduce, but do not rule out, dependence between neighbouring cycles. The 5-cycle gap is a precaution, not an estimated decorrelation time.
 - Two whole-cycle statistics per channel can miss switching transients. There are no significance tests and no probability calibration.
+
+## License
+
+The code in this repository is released under the MIT License (see `LICENSE`).
+The underlying ZeMA dataset is licensed separately under CC BY 4.0 by its authors. The derived feature table and results in `data/` and `output/` are shared under the same CC BY 4.0 terms, and the dataset should be cited as listed in the Data section.
