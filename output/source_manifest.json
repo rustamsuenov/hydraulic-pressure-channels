@@ -1,0 +1,24 @@
+{
+  "sources": [
+    "https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip?download=1",
+    "https://zenodo.org/records/1323611/files/data.zip?download=1"
+  ],
+  "archive_bytes": 76601704,
+  "archive_md5": "ac0b28f34686660219c4e43417053f9e",
+  "archive_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "files_sha256": {
+    "profile.txt": "867987ca884b2f0fd607ad3918329eba887d095af2befa21122cea518eaa584a",
+    "description.txt": "a115e362976a4532bc7d28c471caa257514584bb3f4f6f06f760ca1236761a63",
+    "documentation.txt": "9fe5ce23d5b850df9bf38335588aa98601475b42b7551d10e84b1d075f7b62b4",
+    "PS1.txt": "168e2e663bb511043a15a9c978b93a6e0280b27b113133d0a26f738170af39c0",
+    "PS2.txt": "2c283dac9a874828ac98badd172a136d52b1de580afb05311c47dc02e5e420c5",
+    "PS3.txt": "e671e83d99f37bcfe001fed22cb429002a9da8cad026f8abe4c1b7b284c8637f",
+    "PS4.txt": "fb58417e4a2c4f11d5614b31813b6942eb97f50690688d045090e3e4db2b252f",
+    "PS5.txt": "42b08cddc1fda06ae0b1c665e208680deb7ad1fff9b9cd9b9879a5820fdf4eca",
+    "PS6.txt": "9588d363210ab250cf179d930b6b8831643b55bfd8460e54374df18f37456573"
+  },
+  "download_log": [],
+  "license": "CC BY 4.0, UCI dataset page",
+  "dataset_doi": "10.24432/C5CW21",
+  "zenodo_doi": "10.5281/zenodo.1323611"
+}

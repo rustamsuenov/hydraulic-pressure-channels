@@ -1,0 +1,8 @@
+{
+  "metrics_recomputed_from_saved_predictions": true,
+  "disjoint_cycles": true,
+  "disjoint_condition_runs": true,
+  "minimum_gap_gt_5_cycles": true,
+  "all_36_fits_completed": true,
+  "no_convergence_warnings": true
+}

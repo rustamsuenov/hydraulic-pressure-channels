@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "n_splits": 5,
+  "purge_cycles": 5,
+  "stable_flag": 0,
+  "feature_statistics": [
+    "mean",
+    "std_ddof0"
+  ],
+  "samples_per_cycle": 6000,
+  "sensor_sets": {
+    "S1": [
+      "PS1"
+    ],
+    "S2": [
+      "PS1",
+      "PS2"
+    ],
+    "S3": [
+      "PS1",
+      "PS2",
+      "PS3"
+    ]
+  },
+  "lr": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "tol": 0.0001,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "rf": {
+    "n_estimators": 200,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "prediction_repeats": 30,
+  "ordered_fraction": 0.8,
+  "ordered_test_first_cycle": 1758,
+  "protocol_sha256": "6bf0ea7a83f10fc9e36d388602cd1e6659ff33a1dab04b2dfd899548e630b213",
+  "split_manifest_sha256": "5dbd6026a1389f6a54a9fdb0e83c4029bf9bfec1fc9179c211b6d09431812da6",
+  "locked_before_model_fit_utc": "2026-10-18T13:29:02.839987+00:00"
+}

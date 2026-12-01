@@ -1,0 +1,78 @@
+{
+  "total_cycles": 2205,
+  "included_cycles": 1449,
+  "excluded_cycles": 756,
+  "original_valve_counts": {
+    "100": 1125,
+    "73": 360,
+    "80": 360,
+    "90": 360
+  },
+  "stable_binary_counts": {
+    "1": 1080,
+    "0": 369
+  },
+  "all_runs": 194,
+  "stable_runs": 144,
+  "feature_lag1_correlations": {
+    "PS1_mean": 0.7158773330999788,
+    "PS1_std": 0.8430213535803966,
+    "PS2_mean": 0.7199187048199084,
+    "PS2_std": 0.7613640011125042,
+    "PS3_mean": 0.8930053175461634,
+    "PS3_std": 0.7149199530765247
+  },
+  "feature_exact_duplicate_rows": 0,
+  "stable_flag1_only_normal": true,
+  "time_metadata": "Cycle row order only; no timestamps or independent run sessions supplied",
+  "sensor_audit": [
+    {
+      "sensor": "PS1",
+      "cycles": 2205,
+      "samples_per_cycle": 6000,
+      "nonfinite": 0,
+      "min_bar": 133.13,
+      "max_bar": 191.92
+    },
+    {
+      "sensor": "PS2",
+      "cycles": 2205,
+      "samples_per_cycle": 6000,
+      "nonfinite": 0,
+      "min_bar": 0.0,
+      "max_bar": 167.77
+    },
+    {
+      "sensor": "PS3",
+      "cycles": 2205,
+      "samples_per_cycle": 6000,
+      "nonfinite": 0,
+      "min_bar": 0.0,
+      "max_bar": 18.828
+    },
+    {
+      "sensor": "PS4",
+      "cycles": 2205,
+      "samples_per_cycle": 6000,
+      "nonfinite": 0,
+      "min_bar": 0.0,
+      "max_bar": 10.266
+    },
+    {
+      "sensor": "PS5",
+      "cycles": 2205,
+      "samples_per_cycle": 6000,
+      "nonfinite": 0,
+      "min_bar": 8.318,
+      "max_bar": 10.041
+    },
+    {
+      "sensor": "PS6",
+      "cycles": 2205,
+      "samples_per_cycle": 6000,
+      "nonfinite": 0,
+      "min_bar": 8.268,
+      "max_bar": 9.91
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+Executing cell 1
+
+Executing cell 2
+ZIP: проверен, байт: 76601704
+MD5: ac0b28f34686660219c4e43417053f9e
+
+Executing cell 3
+valve        73   80   90   100
+stable_flag                    
+0            360  360  360  369
+1              0    0    0  756
+Число серий: 194
+Основная популяция: {0: 369, 1: 1080}
+
+Executing cell 4
+sensor  cycles  samples_per_cycle  nonfinite  min_bar  max_bar
+   PS1    2205               6000          0  133.130  191.920
+   PS2    2205               6000          0    0.000  167.770
+   PS3    2205               6000          0    0.000   18.828
+   PS4    2205               6000          0    0.000   10.266
+   PS5    2205               6000          0    8.318   10.041
+   PS6    2205               6000          0    8.268    9.910
+Корреляции соседних циклов (описательная диагностика): {'PS1_mean': 0.7158773330999788, 'PS1_std': 0.8430213535803966, 'PS2_mean': 0.7199187048199084, 'PS2_std': 0.7613640011125042, 'PS3_mean': 0.8930053175461634, 'PS3_std': 0.7149199530765247}
+
+Executing cell 5
+       protocol  fold  n_train  n_test  train_0  train_1  test_0  test_1  min_cycle_gap
+       group_cv     1      943     289      230      713      79     210              6
+       group_cv     2      967     290      268      699      70     220              6
+       group_cv     3      973     290      264      709      70     220              6
+       group_cv     4      954     290      260      694      70     220              6
+       group_cv     5      947     290      243      704      80     210              6
+ordered_holdout     1     1036     409      256      780     109     300              6
+
+Executing cell 6
+Выполнено обучений: 36 Предупреждений: 0
+
+Executing cell 7
+       protocol              model sensor_set  macro_f1  recall_fault  tn  fp  fn   tp
+       group_cv LogisticRegression         S1  0.362665      0.431481 114 255 614  466
+       group_cv LogisticRegression         S2  0.772957      0.723148 366   3 299  781
+       group_cv LogisticRegression         S3  0.788007      0.740741 369   0 280  800
+       group_cv       RandomForest         S1  0.733405      0.882407 211 158 127  953
+       group_cv       RandomForest         S2  0.868967      0.953704 280  89  50 1030
+       group_cv       RandomForest         S3  0.849397      0.939815 273  96  65 1015
+ordered_holdout LogisticRegression         S1  0.423131      1.000000   0 109   0  300
+ordered_holdout LogisticRegression         S2  1.000000      1.000000 109   0   0  300
+ordered_holdout LogisticRegression         S3  0.742767      0.666667 109   0 100  200
+ordered_holdout       RandomForest         S1  0.538476      0.800000  30  79  60  240
+ordered_holdout       RandomForest         S2  0.638412      1.000000  27  82   0  300
+ordered_holdout       RandomForest         S3  0.670082      1.000000  32  77   0  300
+{'python': '3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]', 'numpy': '2.3.5', 'pandas': '2.2.3', 'scikit-learn': '1.8.0', 'matplotlib': '3.10.8'}
+
+Executing cell 8
+
+Executing cell 9
+{'metrics_recomputed_from_saved_predictions': True, 'disjoint_cycles': True, 'disjoint_condition_runs': True, 'minimum_gap_gt_5_cycles': True, 'all_36_fits_completed': True, 'no_convergence_warnings': True}
+
+SUCCESS: all notebook cells executed
